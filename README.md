@@ -3,18 +3,18 @@
 learnwithlane.com: GitHub Pages with Jekyll on. Pushes to `main` go live in about a minute.
 Redesign plan and status: `G:/AI/Business/Learn With Lane/WEBSITE_REDESIGN_PLAN.md`.
 
-## Pages (after redesign step 1, 2026-10-24)
+## Pages (publisher-first since 2026-12-24)
 
 | File | Purpose |
 |------|---------|
-| `index.html` | Home: hero, three doors (classes, English lessons, workbooks), About David, free-worksheets strip |
-| `oklahoma-homeschool-classes.html` | Creature Card Lab, PCTC note, email class list (step 3 adds the Cal.com series booking) |
-| `workbooks.html` | Paid TPT packs (grid copied from the free page's "Full Packs" section) |
+| `index.html` | Home: hero, eight subjects (link to `workbooks.html#<subject>`), paperbacks, free-worksheets strip, About David |
+| `oklahoma-homeschool-classes.html`, `class-list-confirmed.html` | Redirect stubs to Home. Creature Card Lab was removed 2026-12-24 (0 sign-ups); the old pages are in git before that date |
+| `workbooks.html` | Amazon shelf (`#paperbacks`), then paid TPT packs in eight subject sections |
 | `free-phonics-worksheets.html` | Free TPT samplers only, as a filterable library (step 6, 2026-11-16). Paid tiles live on `workbooks.html` |
 | `zh-tw/index.html` | English Lessons (the only ESL page): Conversational $15 / Structured $25, Cal.com booking, English summary. Own Chinese header/footer (not the shared include) |
 | `intro.html`, `classroom.html`, `privacy.html`, `terms.html`, `404.html` | Older pages on the shared header/footer |
 | `services-scheduling.html`, `schedule-a-class/` | Redirect stubs to `/zh-tw/` (English lessons moved there 2026-10-24) |
-| `reading-tutor-oklahoma.html` | Redirect stub to Homeschool Classes (reading tutoring no longer offered, 2026-10-24) |
+| `reading-tutor-oklahoma.html` | Redirect stub to Home (reading tutoring no longer offered, 2026-10-24) |
 | `playbook.html`, `learning-tools/` | Redirect stubs to Free Worksheets. `playbook-access-f5a238088a20.html` stays live, unlinked, for direct buyers |
 
 ## How pages are built
@@ -23,7 +23,7 @@ Redesign plan and status: `G:/AI/Business/Learn With Lane/WEBSITE_REDESIGN_PLAN.
   `{% include head-fonts.html %}`, `{% include header.html %}`, `{% include footer.html %}` from `_includes/`.
   A nav change is one edit in `_includes/header.html`.
 - The gold header button reads `page.header_cta_text` / `page.header_cta_url` from front matter, default
-  "Join the class list". The current page is underlined by `js/script.js`.
+  "Shop on TPT". The current page is underlined by `js/script.js`.
 - Keep Liquid to those forms; `tools/preview.py` only understands them.
 
 ## Free page library (since 2026-11-16)
@@ -36,6 +36,14 @@ Redesign plan and status: `G:/AI/Business/Learn With Lane/WEBSITE_REDESIGN_PLAN.
   assert on the lead's skill list need that assert removed.
 - **Paid tiles go on `workbooks.html` only.** `launch_site_patch.py` scripts written before 11-16 anchor on the free
   page's `ws-pack` grid, which is gone; point copies at `workbooks.html` (same tile markup).
+
+## Workbooks page (since 2026-12-24)
+
+- Sections: `reading`, `fluency`, `word-study`, `phonics`, `grammar`, `math`, `study-skills`, `assessment`. Tile markup did not
+  change, so `launch_site_patch.py` still works: anchor a new tile on a tile **in the same subject**.
+- A new paperback goes on the shelf only once it shows Add to Cart: one `<li class="book">`, a 510 x 660 front cover in
+  `images/books/`, the KDP price. A KDP price change means changing it here too. The home page states how many
+  paperbacks there are and the price range ("Thirteen ... $9.99 to $14.99"): update both.
 
 ## Local preview (no Ruby on this machine)
 
