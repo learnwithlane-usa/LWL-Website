@@ -278,7 +278,7 @@ p { color: var(--ink-soft); }
 /* ---------- Home: paperbacks ---------- */
 .paper { display: grid; grid-template-columns: 1fr 1.3fr; gap: 48px; align-items: center; }
 .paper__row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.paper__row img, .book img { width: 100%; border-radius: 4px; box-shadow: 0 4px 12px rgba(20, 58, 84, 0.25); }
+.paper__row img, .book img { width: 100%; border-radius: 3px; box-shadow: 4px 4px 0 var(--line); }
 
 /* ---------- Workbooks page: subject jump list and Amazon shelf ---------- */
 .jump { border-bottom: 2px solid var(--line); padding: 18px 0; }
@@ -457,7 +457,7 @@ p { color: var(--ink-soft); }
 /* ---------- Product packs (Workbooks page, Free Worksheets page) ---------- */
 .ws-packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
 .ws-pack { text-align: center; }
-.ws-pack img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 12px; border: 2px solid var(--line); display: block; }
+.ws-pack img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 3px; border: 2px solid var(--line); display: block; }
 .ws-pack h3 { font-size: 1.15rem; margin: 12px 0 4px; }
 .ws-pack p { font-size: 0.95rem; margin-bottom: 6px; }
 .ws-pack a { font-weight: 600; font-size: 0.97rem; }
