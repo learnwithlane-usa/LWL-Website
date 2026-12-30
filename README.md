@@ -45,6 +45,10 @@ Redesign plan and status: `G:/AI/Business/Learn With Lane/WEBSITE_REDESIGN_PLAN.
   `images/books/`, the KDP price. A KDP price change means changing it here too. The home page states how many
   paperbacks there are and the price range ("Thirteen ... $9.99 to $14.99"): update both.
 
+## No home location (since 2026-12-30)
+
+No town, region or lake on any page, in schema or in `llms.txt`. "Oklahoma-certified" stays: it names the license.
+
 ## Local preview (no Ruby on this machine)
 
 ```
