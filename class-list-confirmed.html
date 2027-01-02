@@ -1,17 +1,45 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Brevo's confirmation link lands here. The file name is set inside the Brevo form, so keep it. -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NKSDMGBV1S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NKSDMGBV1S');
+  </script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, follow" />
-  <meta http-equiv="refresh" content="0; url=https://learnwithlane.com/" />
-  <link rel="canonical" href="https://learnwithlane.com/" />
-  <title>Learn With Lane</title>
-  <script>location.replace("https://learnwithlane.com/");</script>
+  <title>Here are your worksheets | Learn With Lane</title>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  {% include head-fonts.html %}
+  <link rel="stylesheet" href="/css/styles.css?v=20270102" />
 </head>
 <body>
-  <p style="font-family: system-ui, sans-serif; text-align: center; margin-top: 3rem;">
-    This class is no longer offered. <a href="https://learnwithlane.com/">Go to the Learn With Lane home page</a>.
-  </p>
+  {% include header.html %}
+
+  <main id="main">
+    <section class="section">
+      <div class="container prose" style="max-width: 800px;">
+        <h1>You&rsquo;re on the list. Here are the five sets.</h1>
+        <p class="lead mt-24">The same links are on their way to your inbox, so you can find them later. Each page has the PDF and its answer key.</p>
+        {% include skill-pages.html %}
+        <h2 class="again">One question for you</h2>
+        <p>Who do you teach, and where are they stuck? Write to me at <a href="mailto:david@learnwithlane.com?subject=Who%20I%20teach">david@learnwithlane.com</a>. I read every note, and it helps me decide what to make next.</p>
+        <p>David Lane</p>
+      </div>
+    </section>
+  </main>
+
+  {% include footer.html %}
 </body>
 </html>

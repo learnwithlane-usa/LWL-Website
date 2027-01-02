@@ -8,7 +8,9 @@ Redesign plan and status: `G:/AI/Business/Learn With Lane/WEBSITE_REDESIGN_PLAN.
 | File | Purpose |
 |------|---------|
 | `index.html` | Home: hero, eight subjects (link to `workbooks.html#<subject>`), paperbacks, free-worksheets strip, About David |
-| `oklahoma-homeschool-classes.html`, `class-list-confirmed.html` | Redirect stubs to Home. Creature Card Lab was removed 2026-12-24 (0 sign-ups); the old pages are in git before that date |
+| `main-idea-worksheets.html`, `making-inferences-worksheets.html`, `grade-3-reading-test-prep.html`, `rounding-worksheets.html`, `long-division-worksheets.html` | The five skill pages (2027-01-02, see below) |
+| `class-list-confirmed.html` | Where Brevo's confirm link lands: "You're on the list" with the five sets. The name is fixed inside the Brevo form |
+| `oklahoma-homeschool-classes.html` | Redirect stub to Home. Creature Card Lab was removed 2026-12-24 (0 sign-ups); the old pages are in git before that date |
 | `workbooks.html` | Amazon shelf (`#paperbacks`), then paid TPT packs in eight subject sections |
 | `free-phonics-worksheets.html` | Free TPT samplers only, as a filterable library (step 6, 2026-11-16). Paid tiles live on `workbooks.html` |
 | `zh-tw/index.html` | English Lessons (the only ESL page): Conversational $15 / Structured $25, Cal.com booking, English summary. Own Chinese header/footer (not the shared include) |
@@ -25,6 +27,20 @@ Redesign plan and status: `G:/AI/Business/Learn With Lane/WEBSITE_REDESIGN_PLAN.
 - The gold header button reads `page.header_cta_text` / `page.header_cta_url` from front matter, default
   "Shop on TPT". The current page is underlined by `js/script.js`.
 - Keep Liquid to those forms; `tools/preview.py` only understands them.
+
+## Skill pages and the email sign-up (since 2027-01-02)
+
+- Niche: small-group help for kids in grades 3-5 who are behind, reading first. Plan and the numbers behind it:
+  `G:/AI/Business/Learn With Lane/SITE_PLAN.md`.
+- PDFs (`downloads/worksheets/`) and page images (`images/skills/`) come from `python tools/build_topic_assets.py`. Rerun it
+  whenever one of those free sets is rebuilt. **Only sets that are free on TPT (or made for the site) may go there**: TPT Exclusive
+  forbids giving away a resource we charge for on TPT.
+- `js/skills.js` runs the click-to-check questions (`.try`) and the problem makers (`.maker`, `data-maker="rounding"` or `"division"`).
+- `_includes/skill-pages.html` is the list of skill pages (home, free page, confirm page, each skill page). Add a new page there, in the
+  footer, in `sitemap.xml` and in `llms.txt`.
+- `_includes/signup.html` is the Brevo form (list 5, double opt-in). Setup and test steps: `Business/Learn With Lane/Email/BREVO_SETUP.md`.
+- GA4 events: `worksheet_download`, `worksheet_made`, `store_click` (tpt or amazon), `generate_lead` (sign-up).
+- Changed `css/styles.css`, `js/script.js` or `js/skills.js`? Bump the `?v=` number where it is linked.
 
 ## Free page library (since 2026-11-16)
 

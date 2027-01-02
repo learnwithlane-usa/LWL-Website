@@ -44,7 +44,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="manifest" href="site.webmanifest" />
   {% include head-fonts.html %}
-  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/styles.css?v=20270102" />
   <script id="mcjs">!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/2ead71c5ca41382648058c5be/b974a35a8d81932113199ada4.js");</script>
   <script type="application/ld+json">
   {
@@ -197,16 +197,27 @@
       </div>
     </section>
 
-    <!-- Free worksheets strip -->
+    <!-- Skill pages -->
     <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <h2>Free help for small groups, grades 3&ndash;5</h2>
+        <p class="lead mt-16" style="max-width: 760px;">Five skills that kids this age often need a second try at. Each page has worksheets you can read before you print, practice to do on the screen, and what to say when a student gets it wrong.</p>
+        {% include skill-pages.html %}
+      </div>
+    </section>
+
+    {% include signup.html %}
+
+    <!-- Free worksheets strip -->
+    <section class="section">
       <div class="container">
         <div class="strip">
           <img src="/images/worksheets/free-worksheets-share.jpg" alt="" width="120" loading="lazy" />
           <div>
-            <h2>Try the free ones first</h2>
-            <p>Full, printable pages from the paid packs, with answer keys. No watered-down previews.</p>
+            <h2>More free worksheets on TPT</h2>
+            <p>Phonics, fluency, grammar, prefixes and executive functioning. Full pages from the paid packs, with answer keys.</p>
           </div>
-          <a class="btn btn--secondary" href="/free-phonics-worksheets.html">Get the free worksheets</a>
+          <a class="btn btn--secondary" href="/free-phonics-worksheets.html">See them all</a>
         </div>
       </div>
     </section>

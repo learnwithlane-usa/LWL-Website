@@ -99,7 +99,7 @@
   /* ---------- Brevo sign-up forms (form[data-brevo]) ---------- */
   // Without JS the form posts straight to Brevo and shows Brevo's page.
   // With JS it posts in the background (?isAjax=1 returns JSON) and the
-  // message from the Brevo form's Messages step is shown in place.
+  // form's data-ok text is shown in place (or Brevo's own message without one).
   document.querySelectorAll("form[data-brevo]").forEach(function (form) {
     var status = form.querySelector(".signup__status");
     var button = form.querySelector("button[type=submit]");
@@ -118,7 +118,7 @@
         .then(function (data) {
           if (data.success) {
             form.querySelectorAll(".form-group, button").forEach(function (el) { el.hidden = true; });
-            say(data.message, true);
+            say(form.dataset.ok || data.message, true);
             if (window.gtag) gtag("event", "generate_lead", { form: form.id });
           } else {
             say(data.message || "That didn't go through. Check the fields and try again.", false);
@@ -130,5 +130,18 @@
           button.disabled = false;
         });
     });
+  });
+
+  /* ---------- Count worksheet downloads and clicks out to the stores ---------- */
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || !window.gtag) return;
+    if (/\/downloads\/worksheets\//.test(a.pathname)) {
+      gtag("event", "worksheet_download", { file: a.pathname.split("/").pop() });
+    } else if (/(^|\.)teacherspayteachers\.com$/.test(a.hostname)) {
+      gtag("event", "store_click", { store: "tpt", page: location.pathname });
+    } else if (/(^|\.)amazon\.com$/.test(a.hostname)) {
+      gtag("event", "store_click", { store: "amazon", page: location.pathname });
+    }
   });
 })();

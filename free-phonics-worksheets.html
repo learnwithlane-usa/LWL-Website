@@ -29,7 +29,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="manifest" href="site.webmanifest" />
   {% include head-fonts.html %}
-  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/styles.css?v=20270102" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -143,13 +143,25 @@
       <div class="container">
         <h1>Free Phonics Worksheets You Can Print Today</h1>
         <p class="lead mt-16">More than forty free printables from my phonics, reading, grammar, morphology, math, executive functioning and career packs, kindergarten through grade 8. Pick a subject to narrow the list.</p>
-        <p class="lead mt-16">The downloads are hosted on Teachers Pay Teachers. They are free; you only need a free TPT account to download.</p>
+        <p class="lead mt-16">The five at the top print straight from this site. The rest are on Teachers Pay Teachers, where you need a free account to download them.</p>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Skill pages on this site -->
+    <section class="section" id="skill-pages">
+      <div class="container">
+        <h2>Print these five without an account</h2>
+        <p class="mt-16" style="max-width: 760px;">The PDF is on the page, along with practice to do on the screen and what to say when a student gets it wrong. Everything further down is free on TPT.</p>
+        {% include skill-pages.html %}
       </div>
     </section>
 
     <hr class="divider" />
 
     <!-- The samplers -->
+
     <section class="section section--center">
       <div class="container">
         <h2>Pick the One That Fits Your Reader</h2>

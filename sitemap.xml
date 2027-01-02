@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://learnwithlane.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://learnwithlane.com/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://learnwithlane.com/zh-tw/" />
@@ -17,12 +17,37 @@
   </url>
   <url>
     <loc>https://learnwithlane.com/free-phonics-worksheets.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://learnwithlane.com/workbooks.html</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://learnwithlane.com/main-idea-worksheets.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://learnwithlane.com/making-inferences-worksheets.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://learnwithlane.com/grade-3-reading-test-prep.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://learnwithlane.com/rounding-worksheets.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://learnwithlane.com/long-division-worksheets.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
   </url>
 </urlset>
