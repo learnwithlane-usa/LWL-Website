@@ -113,7 +113,10 @@
       if (!window.fetch) return;
       e.preventDefault();
       button.disabled = true;
-      fetch(form.action + "?isAjax=1", { method: "POST", body: new FormData(form) })
+      var fields = new FormData(form);
+      // Brevo's form will not take an empty first name, so the emails greet "Hi there," instead.
+      if (form.dataset.blankName && !String(fields.get("FIRSTNAME") || "").trim()) fields.set("FIRSTNAME", form.dataset.blankName);
+      fetch(form.action + "?isAjax=1", { method: "POST", body: fields })
         .then(function (r) { return r.json(); })
         .then(function (data) {
           if (data.success) {

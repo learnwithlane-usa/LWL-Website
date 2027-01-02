@@ -649,7 +649,7 @@ p { color: var(--ink-soft); }
 .mail__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
 .mail h2 + p, .mail p + p { margin-top: 12px; }
 .signup .form-group { margin-bottom: 14px; }
-.signup .form-group input { min-height: 46px; border-color: #b9ad93; font-size: 1rem; }
+.signup .form-group input, .signup .form-group select { min-height: 46px; border-color: #b9ad93; font-size: 1rem; }
 .signup .btn { margin-top: 4px; }
 .signup .btn[disabled] { opacity: 0.7; cursor: wait; }
 .signup__trap {
